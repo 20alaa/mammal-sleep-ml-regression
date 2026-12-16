@@ -17,7 +17,6 @@ An exploratory machine learning regression project analyzing physiological and e
 | **KNN Regressor (k=5)** | 3.045 | 3.516 | 0.390 | 0.090 | 3.370 |
 | **SVR (RBF Kernel)** | 2.674 | 3.402 | 0.429 | -0.030 | 3.493 |
 
-![Model Evaluation Charts](report_charts.png)
 
 ## Findings & Limitations
 - Selected strictly by training-set 5-fold CV MAE, **Linear Regression (Raw)** achieved the lowest training CV error (`2.724` hours), but exhibited sharp instability on the held-out test split (`Test R² = -0.258`) due to extreme body-mass outliers (e.g., African Elephant at 6,654 kg) and small sample size (`n = 58`).
